@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - fix/https-origin-deploy-20260730
   workflow_dispatch:
 
 permissions:
