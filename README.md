@@ -1,6 +1,6 @@
 # TOMORROWWORKS · Digital Studio — Website
 
-Statische Website für TOMORROWWORKS — Websites, individuelle Web-Apps, KI-Einstieg und ergänzende Printleistungen für Unternehmen. TOMORROWWORKS ist das Digital Studio der Gärtner GmbH Karosserie + Lack in Mosbach.
+Statische Website für TOMORROWWORKS — Websites, individuelle Web-Apps, KI-Einstieg und ergänzende Printleistungen für Unternehmen. TOMORROWWORKS ist das Digital Studio von Christopher Gärtner in Mosbach.
 
 ## Aufbau
 
@@ -8,6 +8,7 @@ Statische Website für TOMORROWWORKS — Websites, individuelle Web-Apps, KI-Ein
 |---|---|
 | `index.html` | Startseite mit Leistungen, Praxisbelegen, Team, FAQ und Projektanfrage |
 | `websites.html`, `apps.html`, `ki-einstieg.html` | Leistungsseiten |
+| `wissen.html` | Praxiswissen, News und KI-Kampagnenentwürfe |
 | `projekte.html` | Projekt- und Referenzübersicht |
 | `preise.html` | Budgetorientierung und Angebotsablauf |
 | `visitenkarten.html` | Lokaler Visitenkarten-Konfigurator mit Preisvorschau |
@@ -17,7 +18,8 @@ Statische Website für TOMORROWWORKS — Websites, individuelle Web-Apps, KI-Ein
 
 ## Eigenschaften
 
-- Reines HTML/CSS/JS — **kein Build-Schritt und kein Tracking**.
+- Reines HTML/CSS/JS — **kein Build-Schritt**.
+- Cookielose eigene Reichweitenmessung; optionale Google-Ads-Messung erst nach Einwilligung.
 - Läuft offline: `index.html` doppelklicken oder beliebigen statischen Server auf den Ordner zeigen.
 - Responsiv (Mobil bis Desktop), `prefers-reduced-motion` wird respektiert.
 
@@ -31,7 +33,7 @@ Die eingerichtete Markenadresse für Website-Anfragen ist `info@tomorrowworks-ag
 
 ## Deployment
 
-Die Website wird über GitHub Pages unter `https://www.tomorrowworks-agentur.de` veröffentlicht. Der Ordnerinhalt wird ohne Build-Schritt bereitgestellt.
+Die Website wird über IONOS Webhosting unter `https://www.tomorrowworks-agentur.de` veröffentlicht. Ein Push auf den freigegebenen Produktionszweig überträgt die statischen Dateien per GitHub Actions und SFTP; es gibt keinen Build-Schritt.
 
 ## Status
 

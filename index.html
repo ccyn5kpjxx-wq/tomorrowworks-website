@@ -29,10 +29,10 @@
   "telephone": "+49 1522 7706694",
   "email": "info@tomorrowworks-agentur.de",
   "areaServed": "Deutschland",
-  "parentOrganization": {"@type": "Organization", "name": "Gärtner GmbH Karosserie + Lack"},
+  "founder": {"@type": "Person", "name": "Christopher Gärtner"},
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Binauer Höhe 4",
+    "streetAddress": "Ziegelsteige 31",
     "postalCode": "74821",
     "addressLocality": "Mosbach",
     "addressCountry": "DE"
@@ -485,6 +485,34 @@
 
   .price-bridge{padding:78px 0;background:var(--paper-2)}.price-bridge-card{display:grid;grid-template-columns:1fr auto;align-items:center;gap:40px;border-radius:28px;background:var(--orange-soft);border:1px solid #ffd8c5;padding:38px}.price-bridge-card h2{font-size:clamp(34px,4vw,49px);margin:13px 0 9px}.price-bridge-card p{color:#71412b;font-size:14px;max-width:700px}.price-bridge-slogan{font-size:18px!important;font-weight:800;color:#7d3512!important;margin:0 0 15px}.price-bridge-promise{display:inline-flex;margin-top:16px;padding:8px 12px;border:1px solid rgba(125,53,18,.2);border-radius:999px;color:#7d3512!important;font-size:11px!important;font-weight:800;letter-spacing:.04em;text-transform:uppercase}.price-bridge-price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:18px;color:#7d3512}.price-bridge-price strong{font-size:24px;letter-spacing:-.035em}.price-bridge-price span{font-size:13px;font-weight:700}
 
+  /* KI für den ganzen Betrieb */
+  .enterprise-ai{padding:112px 0;background:var(--night);color:#fff;overflow:hidden}
+  .enterprise-ai-grid{display:grid;grid-template-columns:minmax(0,.86fr) minmax(470px,1.14fr);gap:76px;align-items:center}
+  .enterprise-ai-copy h2{font-size:clamp(44px,5.6vw,70px);margin:20px 0 23px;max-width:760px}
+  .enterprise-ai-copy h2 em{display:block;color:var(--orange);font-style:normal}
+  .enterprise-ai-lead{max-width:690px;color:#b3b9bf;font-size:18px;line-height:1.65}
+  .enterprise-ai-principle{display:flex;align-items:flex-start;gap:11px;margin-top:24px;padding:16px 18px;border:1px solid rgba(98,213,139,.2);border-radius:15px;background:rgba(98,213,139,.07);color:#ced8d2;font-size:12px;line-height:1.55}
+  .enterprise-ai-principle i{width:9px;height:9px;margin-top:5px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px rgba(98,213,139,.1);flex:none}
+  .enterprise-ai-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:31px}
+  .enterprise-ai .button.secondary{color:#fff;background:#21252a;border-color:#343940}
+  .enterprise-board{position:relative;border:1px solid rgba(255,255,255,.1);border-radius:29px;background:#15191d;padding:15px;box-shadow:0 34px 90px rgba(0,0,0,.32)}
+  .enterprise-board::before{content:"";position:absolute;inset:-100px -80px auto auto;width:280px;height:280px;border-radius:50%;background:rgba(255,100,26,.16);filter:blur(55px);pointer-events:none}
+  .enterprise-board-top{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:6px 7px 18px;color:#aeb5bb;font-size:10px;font-weight:760;letter-spacing:.08em;text-transform:uppercase}
+  .enterprise-board-status{display:flex;align-items:center;gap:7px;color:#8fe5ac}.enterprise-board-status i{width:7px;height:7px;border-radius:50%;background:var(--green)}
+  .enterprise-board-main{position:relative;border-radius:20px;background:#20252a;padding:20px}
+  .enterprise-board-main>p{color:#858d94;font-size:9px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+  .enterprise-board-main h3{font-size:28px;margin:8px 0 20px}
+  .enterprise-signals{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .enterprise-signal{min-height:126px;border:1px solid rgba(255,255,255,.08);border-radius:15px;background:#282e34;padding:14px}
+  .enterprise-signal span{display:block;color:#868e95;font-size:8px;font-weight:780;letter-spacing:.08em;text-transform:uppercase}
+  .enterprise-signal b{display:block;margin:11px 0 6px;font-size:13px}
+  .enterprise-signal p{color:#aeb5bb;font-size:10px;line-height:1.45}
+  .enterprise-signal.attention{border-color:rgba(255,144,91,.35);background:#30251f}.enterprise-signal.attention b{color:#ff9b6c}
+  .enterprise-human{display:flex;align-items:center;gap:10px;margin-top:11px;padding:13px 14px;border-radius:13px;background:var(--orange);color:var(--ink);font-size:11px;font-weight:760}.enterprise-human span{margin-left:auto;font-size:9px;text-transform:uppercase;letter-spacing:.06em}
+
+  @media (max-width:980px){
+    .enterprise-ai-grid{grid-template-columns:1fr;gap:52px}.enterprise-ai-copy{max-width:720px}.enterprise-board{max-width:680px;width:100%;margin:auto}
+  }
   @media (max-width:1080px){
     .desktop-nav{gap:17px}.desktop-nav a:nth-child(3){display:none}
     .hero-grid{grid-template-columns:minmax(0,.9fr) minmax(460px,1.1fr);gap:36px}.hero h1{font-size:61px}
@@ -542,6 +570,7 @@
     .print-shell{grid-template-columns:1fr}.print-actions{display:flex;min-width:0;flex-wrap:wrap}.print-actions .button{width:auto}
     .delivery-grid{grid-template-columns:1fr 1fr}.delivery-step:nth-child(2){border-right:0}.delivery-step:nth-child(-n+2){border-bottom:1px solid #dcd9d2}
     .price-bridge-card{grid-template-columns:1fr}.price-bridge-card .button{width:max-content}
+    .enterprise-ai-grid{grid-template-columns:1fr;gap:52px}.enterprise-ai-copy{max-width:720px}.enterprise-board{max-width:680px;width:100%;margin:auto}
   }
   @media (max-width:600px){
     .brand-sub{font-size:6px}.studio-stage{min-height:500px;margin:0 -5px}.studio-window{padding:9px;border-radius:23px;transform:none}.studio-canvas{min-height:405px;padding:15px}.studio-tabs{display:none}
@@ -551,6 +580,7 @@
     .delivery-grid{grid-template-columns:1fr}.delivery-step{border-right:0;border-bottom:1px solid #dcd9d2;min-height:215px}.delivery-step:last-child{border-bottom:0}.delivery-step:nth-child(-n+2){border-bottom:1px solid #dcd9d2}.delivery-step > span{margin-bottom:28px}
     .delivery-trust{grid-template-columns:1fr}
     .price-bridge{padding:80px 0}.price-bridge-card{padding:27px 23px;border-radius:23px}.price-bridge-card .button{width:100%}
+    .enterprise-ai{padding:84px 0}.enterprise-ai-copy h2{font-size:42px}.enterprise-ai-lead{font-size:16px}.enterprise-ai-actions{display:grid}.enterprise-board{padding:9px;border-radius:23px}.enterprise-board-top{align-items:flex-start}.enterprise-board-main{padding:16px}.enterprise-board-main h3{font-size:24px}.enterprise-signals{grid-template-columns:1fr}.enterprise-signal{min-height:0}.enterprise-human{align-items:flex-start;flex-wrap:wrap}.enterprise-human span{width:100%;margin-left:0}
   }
   @media (max-width:350px){.nav-shell > .nav-cta{display:none}.hero h1{font-size:43px}.section-head h2,.problem h2,.method h2{font-size:36px}.contact h2{font-size:40px;overflow-wrap:anywhere}.console-main{padding-inline:12px}.demo-label{display:none}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.console{transform:none}}
@@ -570,6 +600,7 @@
       <a href="apps.html">Apps</a>
       <a href="ki-einstieg.html">KI-Einstieg</a>
       <a href="projekte.html">Projekte</a>
+      <a href="wissen.html">Wissen</a>
       <a href="preise.html">Preise</a>
     </nav>
     <a class="nav-cta" href="#kontakt">Erstgespräch · 20 Min. <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -691,19 +722,44 @@
     </div>
   </section>
 
+  <section class="enterprise-ai" aria-labelledby="enterprise-ai-title">
+    <div class="wrap enterprise-ai-grid">
+      <div class="enterprise-ai-copy reveal">
+        <p class="eyebrow light">KI-Einstieg für den ganzen Betrieb</p>
+        <h2 id="enterprise-ai-title">Weniger Verwaltung. <em>Mehr Zeit für produktive Arbeit.</em></h2>
+        <p class="enterprise-ai-lead">KI entfaltet ihren Wert nicht als einzelner Chatbot, sondern eingebettet in Ihre echten Abläufe. TOMORROWWORKS verbindet freigegebene Daten, Dokumente und Wissen in einem zentralen Cockpit. Routine wird vorbereitet, fehlende oder widersprüchliche Angaben werden sichtbar – Ihre Mitarbeitenden prüfen und entscheiden.</p>
+        <p class="enterprise-ai-principle"><i></i><span>Wir starten mit einem klaren Prozess und definierten Zugriffsrechten. Sensible Freigaben und fachliche Entscheidungen bleiben beim Menschen.</span></p>
+        <div class="enterprise-ai-actions"><a class="button primary" href="#kontakt">KI-Potenzial prüfen · 20 Min.</a><a class="button secondary" href="wissen.html#unternehmen-ki">News &amp; Kampagnen ansehen</a></div>
+      </div>
+      <div class="enterprise-board reveal">
+        <div class="enterprise-board-top"><span>TOMORROWWORKS · Unternehmens-Cockpit</span><span class="enterprise-board-status"><i></i>Aktueller Stand</span></div>
+        <div class="enterprise-board-main">
+          <p>Heute im Blick</p><h3>Abläufe gemeinsam verbessern</h3>
+          <div class="enterprise-signals">
+            <article class="enterprise-signal"><span>Auftragseingang</span><b>Informationen gebündelt</b><p>Anfrage, Dokumente und Zuständigkeit an einem Ort.</p></article>
+            <article class="enterprise-signal"><span>Wissen</span><b>Antwort mit Grundlage</b><p>Freigegebene Unterlagen und Regeln bleiben nachvollziehbar.</p></article>
+            <article class="enterprise-signal attention"><span>Auffälligkeit</span><b>Angabe widersprüchlich</b><p>Das System markiert den Punkt, statt ihn still zu übernehmen.</p></article>
+            <article class="enterprise-signal"><span>Nächster Schritt</span><b>Vorschlag vorbereitet</b><p>Das Team sieht Aufgabe, Kontext und zuständige Person.</p></article>
+          </div>
+          <div class="enterprise-human">✓ Fachliche Prüfung vorgesehen <span>Mensch entscheidet</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="founder" id="gruender" aria-labelledby="founder-title">
     <div class="wrap">
       <div class="founder-head reveal">
         <p class="eyebrow">Ihre Ansprechpartner</p>
         <h2 class="founder-heading" id="founder-title">Unternehmerische Praxis. <em>Digitale Umsetzung.</em></h2>
-        <p class="founder-intro"><strong>TOMORROWWORKS ist das Digital Studio der Gärtner GmbH Karosserie + Lack.</strong> Entstanden ist es aus digitalen Lösungen für den eigenen Werkstattbetrieb. Heute begleiten wir damit auch andere Unternehmen.</p>
+        <p class="founder-intro"><strong>TOMORROWWORKS ist das Digital Studio von Christopher Gärtner.</strong> Entstanden ist es aus digitalen Lösungen für den eigenen Werkstattbetrieb. Heute begleiten wir damit auch andere Unternehmen.</p>
       </div>
       <div class="team-grid">
         <article class="team-card reveal">
           <figure class="team-portrait">
-            <picture><source srcset="bilder/christopher-gaertner-portrait.webp" type="image/webp"><img src="bilder/christopher-gaertner-portrait.jpg" alt="Christopher Gärtner, Gründer und Geschäftsführer von TOMORROWWORKS" width="1000" height="1250" loading="lazy" decoding="async"></picture>
+            <picture><source srcset="bilder/christopher-gaertner-portrait.webp" type="image/webp"><img src="bilder/christopher-gaertner-portrait.jpg" alt="Christopher Gärtner, Gründer und Inhaber von TOMORROWWORKS" width="1000" height="1250" loading="lazy" decoding="async"></picture>
           </figure>
-          <div class="team-body"><h3>Christopher Gärtner</h3><p class="team-role">Gründer &amp; Geschäftsführer</p><p class="team-bio">Verbindet Anforderungen aus dem eigenen Betrieb mit Konzeption, Gestaltung und technischer Umsetzung.</p></div>
+          <div class="team-body"><h3>Christopher Gärtner</h3><p class="team-role">Gründer &amp; Inhaber</p><p class="team-bio">Verbindet Anforderungen aus dem eigenen Betrieb mit Konzeption, Gestaltung und technischer Umsetzung.</p></div>
         </article>
         <article class="team-card reveal">
           <figure class="team-portrait flavio">
@@ -806,15 +862,15 @@
           </div>
         </form>
       </div>
-      <div class="contact-options"><a href="tel:+4915227706694">0152&nbsp;27706694</a><span>TOMORROWWORKS · Digital Studio der Gärtner GmbH</span><span>Mosbach · Baden-Württemberg</span></div>
+      <div class="contact-options"><a href="tel:+4915227706694">0152&nbsp;27706694</a><span>TOMORROWWORKS · Christopher Gärtner</span><span>Ziegelsteige 31 · 74821 Mosbach</span></div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap footer-inner">
-    <div><p class="footer-brand">tomorrowworks. · Digital Studio</p><p>© 2026 TOMORROWWORKS — ein Angebot der Gärtner GmbH Karosserie + Lack</p></div>
-    <nav class="footer-links" aria-label="Navigation im Seitenfuß"><a href="websites.html">Websites</a><a href="apps.html">Apps</a><a href="ki-einstieg.html">KI-Einstieg</a><a href="projekte.html">Projekte</a><a href="preise.html">Preise</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+    <div><p class="footer-brand">tomorrowworks. · Digital Studio</p><p>© 2026 TOMORROWWORKS · Christopher Gärtner</p></div>
+    <nav class="footer-links" aria-label="Navigation im Seitenfuß"><a href="websites.html">Websites</a><a href="apps.html">Apps</a><a href="ki-einstieg.html">KI-Einstieg</a><a href="projekte.html">Projekte</a><a href="wissen.html">Wissen</a><a href="preise.html">Preise</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
   </div>
 </footer>
 
