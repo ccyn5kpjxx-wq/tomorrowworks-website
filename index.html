@@ -17,6 +17,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="bilder/hero-weisse-ziegelwand-blumen-rechts-v3.webp" type="image/webp">
 <link rel="stylesheet" href="kontakt.css?v=1">
+<link rel="stylesheet" href="projekt-vorschau.css?v=1">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 {
@@ -100,16 +101,16 @@
   .menu-button[aria-expanded="true"]::after{transform:translateY(-7px) rotate(-45deg)}
 
   /* Hero */
-  .hero{position:relative;min-height:830px;padding:132px 0 72px;overflow:hidden;background:var(--paper) url("bilder/hero-weisse-ziegelwand-blumen-rechts-v3.webp") center top/cover no-repeat}
+  .hero{position:relative;min-height:740px;padding:118px 0 56px;overflow:hidden;background:var(--paper) url("bilder/hero-weisse-ziegelwand-blumen-rechts-v3.webp") center top/cover no-repeat}
   .hero::before{content:"";position:absolute;z-index:0;width:600px;height:600px;border-radius:50%;background:rgba(255,100,26,.08);filter:blur(3px);right:-280px;top:-270px;pointer-events:none}
   .hero::after{content:"";position:absolute;z-index:0;inset:0;background:linear-gradient(90deg,rgba(243,241,235,.8) 0%,rgba(243,241,235,.58) 43%,rgba(243,241,235,.18) 76%,rgba(243,241,235,.04) 100%),linear-gradient(180deg,rgba(243,241,235,.16) 0%,rgba(243,241,235,0) 55%,rgba(243,241,235,.54) 100%);pointer-events:none}
   .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.92fr) minmax(500px,1.08fr);align-items:center;gap:72px}
   .hero-copy{padding-top:14px}
-  .hero h1{font-size:clamp(58px,5.4vw,80px);max-width:720px;margin:25px 0 27px}
+  .hero h1{font-size:clamp(56px,5vw,74px);max-width:720px;margin:22px 0 24px}
   .hero h1 em{font-style:normal;color:var(--orange)}
   .hero-lead{font-size:21px;line-height:1.55;color:#515559;max-width:650px}
   .hero-lead strong{color:var(--ink);font-weight:720}
-  .hero-actions{display:flex;align-items:center;gap:13px;margin-top:36px;flex-wrap:wrap}
+  .hero-actions{display:flex;align-items:center;gap:13px;margin-top:30px;flex-wrap:wrap}
   .button{min-height:52px;display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:0 23px;font-size:15px;font-weight:740;transition:transform .2s,box-shadow .2s,background .2s}
   .button:hover{transform:translateY(-2px)}
   .button.primary{background:var(--orange);color:#17120f;box-shadow:0 14px 35px rgba(255,100,26,.22)}
@@ -117,7 +118,7 @@
   .button.secondary{background:rgba(255,255,255,.68);border:1px solid var(--line)}
   .button.secondary:hover{background:#fff}
   .hero-note{margin-top:15px;color:#777a7d;font-size:13px}
-  .hero-proof{display:flex;gap:25px;flex-wrap:wrap;margin-top:46px;padding-top:25px;border-top:1px solid var(--line);color:#4e5154;font-size:13px;font-weight:650}
+  .hero-proof{display:flex;gap:25px;flex-wrap:wrap;margin-top:36px;padding-top:23px;border-top:1px solid var(--line);color:#4e5154;font-size:13px;font-weight:650}
   .hero-proof span{display:flex;align-items:center;gap:8px}
   .hero-proof i{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 0 4px rgba(98,213,139,.13)}
 
@@ -619,7 +620,7 @@
         <p class="hero-lead">TOMORROWWORKS plant, gestaltet und programmiert Firmenwebsites, individuelle Unternehmens-Apps und einen nachvollziehbaren Einstieg in KI — passend zu Ihrem Betrieb.</p>
         <div class="hero-actions">
           <a class="button primary" href="#kontakt">Kostenloses Erstgespräch · 20 Min. <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="button secondary" href="projekte.html">Echte Projekte ansehen</a>
+          <a class="button secondary" href="#live-projekte">Live-Websites ansehen</a>
         </div>
         <p class="hero-note">Persönlich in Mosbach oder online · passend zu Ihrem Betrieb</p>
         <div class="hero-proof" role="group" aria-label="Leistungsversprechen">
@@ -696,6 +697,42 @@
         </a>
       </div>
       <p class="connection-note"><i></i>Schnittstellen, Automatisierung und Datenverbindungen gehören dazu, wenn sie die Lösung besser machen — nicht als Selbstzweck.</p>
+    </div>
+  </section>
+
+  <section class="home-live-projects" id="live-projekte" aria-labelledby="home-live-title">
+    <div class="wrap">
+      <div class="home-live-head reveal">
+        <div><p class="eyebrow light">Live-Projektstudio</p><h2 id="home-live-title">Nicht nur darüber sprechen. <em>Direkt ansehen.</em></h2></div>
+        <p>Drei veröffentlichte Websites, drei unterschiedliche Aufgaben. Die interaktive Vorschau wird erst nach Ihrem Klick geladen und lässt sich zwischen Desktop und Mobil umschalten.</p>
+      </div>
+      <div class="home-live-grid">
+        <article class="home-live-card reveal">
+          <figure class="home-live-visual">
+            <span class="home-live-browserbar" aria-hidden="true"><i></i><i></i><i></i></span>
+            <img src="bilder/screenshots/homepages/rizzato-kuechen-homepage.png" alt="Startseite von Rizzato Küchen" width="1265" height="712" loading="lazy" decoding="async">
+            <figcaption class="home-live-badge"><i></i>Veröffentlicht</figcaption>
+          </figure>
+          <div class="home-live-copy"><small>Website &amp; Partnerportal</small><h3>Rizzato Küchen</h3><p>Öffentlicher Auftritt und geschützte Partnerabwicklung als zwei klar getrennte, zusammenhängende Wege.</p><div class="home-live-actions"><a class="live-preview-trigger" href="https://rizzatokuechen.de/" target="_blank" rel="noopener noreferrer" data-live-project="rizzato" aria-haspopup="dialog">Live-Vorschau starten <span aria-hidden="true">→</span></a></div></div>
+        </article>
+        <article class="home-live-card reveal">
+          <figure class="home-live-visual">
+            <span class="home-live-browserbar" aria-hidden="true"><i></i><i></i><i></i></span>
+            <img src="bilder/screenshots/homepages/auto-lackierzentrum-homepage.png" alt="Startseite von Gärtner Karosserie und Lack" width="1265" height="712" loading="lazy" decoding="async">
+            <figcaption class="home-live-badge"><i></i>Veröffentlicht</figcaption>
+          </figure>
+          <div class="home-live-copy"><small>Website · Karosserie &amp; Lack</small><h3>Gärtner</h3><p>Ein zentraler Einstieg für Schaden, Reparatur, Mietwagen, digitale Portale und direkten Kontakt.</p><div class="home-live-actions"><a class="live-preview-trigger" href="https://auto-lackierzentrum.de/" target="_blank" rel="noopener noreferrer" data-live-project="gaertner" aria-haspopup="dialog">Website live ansehen <span aria-hidden="true">↗</span></a></div></div>
+        </article>
+        <article class="home-live-card reveal">
+          <figure class="home-live-visual">
+            <span class="home-live-browserbar" aria-hidden="true"><i></i><i></i><i></i></span>
+            <img src="bilder/screenshots/homepages/autovermietung-mos-homepage.png" alt="Startseite der Autovermietung MOS" width="1265" height="712" loading="lazy" decoding="async">
+            <figcaption class="home-live-badge"><i></i>Veröffentlicht</figcaption>
+          </figure>
+          <div class="home-live-copy"><small>Website · Mietwagen &amp; Auto-Abo</small><h3>Autovermietung MOS</h3><p>Fahrzeuge, Konditionen und Anfragewege führen Interessenten verständlich zum passenden Mobilitätsangebot.</p><div class="home-live-actions"><a class="live-preview-trigger" href="https://www.autovermietung-mos.de/mietwagen-vorschau/" target="_blank" rel="noopener noreferrer" data-live-project="autovermietung" aria-haspopup="dialog">Live-Vorschau starten <span aria-hidden="true">→</span></a></div></div>
+        </article>
+      </div>
+      <div class="home-live-footer reveal"><span>Keine automatische Verbindung: Eine externe Website lädt erst, wenn Sie die Vorschau bewusst öffnen.</span><a href="projekte.html#live-projekte">Alle Projekte im Live-Labor ansehen <span aria-hidden="true">→</span></a></div>
     </div>
   </section>
 
@@ -923,6 +960,7 @@
   }
 </script>
 <script src="kontakt.js?v=1" defer></script>
+<script src="projekt-vorschau.js?v=1" defer></script>
 <script src="analytics.js?v=1" defer></script>
 <script src="google-ads.js?v=1" defer></script>
 </body>
