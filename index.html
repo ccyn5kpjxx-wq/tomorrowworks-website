@@ -101,12 +101,12 @@
   .menu-button[aria-expanded="true"]::after{transform:translateY(-7px) rotate(-45deg)}
 
   /* Hero */
-  .hero{position:relative;min-height:740px;padding:118px 0 56px;overflow:hidden;background:var(--paper) url("bilder/hero-weisse-ziegelwand-blumen-rechts-v3.webp") center top/cover no-repeat}
-  .hero::before{content:"";position:absolute;z-index:0;width:600px;height:600px;border-radius:50%;background:rgba(255,100,26,.08);filter:blur(3px);right:-280px;top:-270px;pointer-events:none}
-  .hero::after{content:"";position:absolute;z-index:0;inset:0;background:linear-gradient(90deg,rgba(243,241,235,.8) 0%,rgba(243,241,235,.58) 43%,rgba(243,241,235,.18) 76%,rgba(243,241,235,.04) 100%),linear-gradient(180deg,rgba(243,241,235,.16) 0%,rgba(243,241,235,0) 55%,rgba(243,241,235,.54) 100%);pointer-events:none}
-  .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.92fr) minmax(500px,1.08fr);align-items:center;gap:72px}
-  .hero-copy{padding-top:14px}
-  .hero h1{font-size:clamp(56px,5vw,74px);max-width:720px;margin:22px 0 24px}
+  .hero{position:relative;min-height:720px;padding:122px 0 62px;overflow:hidden;background:radial-gradient(circle at 75% 14%,rgba(255,100,26,.12),transparent 28%),radial-gradient(circle at 10% 90%,rgba(255,255,255,.82),transparent 35%),linear-gradient(145deg,#f7f5ef 0%,#eeece5 100%)}
+  .hero::before{content:"";position:absolute;z-index:0;width:520px;height:520px;border-radius:50%;border:1px solid rgba(17,19,21,.07);right:-235px;top:-245px;pointer-events:none}
+  .hero::after{content:"";position:absolute;z-index:0;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(17,19,21,.15),transparent);pointer-events:none}
+  .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(520px,1.1fr);align-items:center;gap:58px}
+  .hero-copy{padding-top:4px}
+  .hero h1{font-size:clamp(54px,4.8vw,72px);max-width:690px;margin:22px 0 24px}
   .hero h1 em{font-style:normal;color:var(--orange)}
   .hero-lead{font-size:21px;line-height:1.55;color:#515559;max-width:650px}
   .hero-lead strong{color:var(--ink);font-weight:720}
@@ -121,6 +121,17 @@
   .hero-proof{display:flex;gap:25px;flex-wrap:wrap;margin-top:36px;padding-top:23px;border-top:1px solid var(--line);color:#4e5154;font-size:13px;font-weight:650}
   .hero-proof span{display:flex;align-items:center;gap:8px}
   .hero-proof i{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 0 4px rgba(98,213,139,.13)}
+
+  .team-hero-stage{position:relative;min-height:560px;display:grid;place-items:center;isolation:isolate}
+  .team-hero-stage::before{content:"";position:absolute;z-index:-1;width:82%;aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,rgba(255,100,26,.24),rgba(17,19,21,.08));filter:blur(48px);opacity:.74}
+  .team-hero-frame{position:relative;width:min(100%,660px);margin:0;background:var(--night);border:10px solid rgba(255,255,255,.88);border-radius:34px;overflow:hidden;box-shadow:0 38px 90px rgba(17,19,21,.22);transform:rotate(.45deg)}
+  .team-hero-frame img{display:block;width:100%;height:auto;aspect-ratio:1280/853;object-fit:cover;object-position:center}
+  .team-hero-caption{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:9px 24px;padding:18px 21px 17px;color:#fff}
+  .team-hero-caption span{color:var(--orange);font-size:10px;font-weight:820;letter-spacing:.1em;text-transform:uppercase}
+  .team-hero-caption strong{grid-column:1;font-size:16px;letter-spacing:-.02em}
+  .team-hero-caption small{grid-column:2;grid-row:1 / span 2;max-width:175px;color:#aeb4ba;font-size:11px;line-height:1.45;text-align:right}
+  .team-hero-mark{position:static;z-index:auto;grid-column:1;display:inline-flex;width:max-content;align-items:center;gap:8px;padding:7px 10px;border-radius:999px;background:#21252a;color:#fff;box-shadow:none;backdrop-filter:none;font-size:10px;font-weight:780;letter-spacing:.08em;text-transform:uppercase}
+  .team-hero-mark::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px rgba(255,100,26,.14)}
 
   .product-stage{position:relative;min-height:610px;display:grid;place-items:center}
   .stage-glow{position:absolute;width:470px;height:470px;border-radius:50%;background:linear-gradient(135deg,rgba(255,100,26,.34),rgba(114,126,255,.16));filter:blur(55px);opacity:.72}
@@ -518,7 +529,7 @@
   }
   @media (max-width:1080px){
     .desktop-nav{gap:17px}.desktop-nav a:nth-child(3){display:none}
-    .hero-grid{grid-template-columns:minmax(0,.9fr) minmax(460px,1.1fr);gap:36px}.hero h1{font-size:61px}
+    .hero-grid{grid-template-columns:minmax(0,.9fr) minmax(450px,1.1fr);gap:36px}.hero h1{font-size:53px}.team-hero-stage{align-self:start;margin-top:30px}
     .practice-card{right:0}
     .case-small{grid-template-columns:180px 1fr}.case-reference{grid-template-columns:minmax(310px,.84fr) minmax(0,1.16fr)}
     .bento{grid-template-columns:1fr 1fr}.bento-card.large{grid-row:span 2}.bento-card:last-child{grid-column:2}
@@ -530,8 +541,9 @@
     .desktop-nav a,.desktop-nav a:nth-child(3){display:block;padding:12px 13px;border-radius:10px}
     .desktop-nav a:hover{background:#f5f3ee}.desktop-nav a::after{display:none}
     .nav-shell > .nav-cta{margin-left:auto}.menu-button{display:block}
-    .hero{padding-top:125px;min-height:auto;background-position:center top;background-size:auto 820px}
+    .hero{padding-top:125px;min-height:auto}
     .hero-grid{grid-template-columns:1fr;gap:58px}.hero-copy{text-align:center}.hero .eyebrow{justify-content:center}.hero h1{font-size:clamp(50px,10vw,72px);margin-inline:auto}.hero-lead{margin-inline:auto}.hero-actions,.hero-proof{justify-content:center}
+    .team-hero-stage{order:-1;min-height:0;align-self:auto;margin-top:0}.team-hero-frame{max-width:680px;transform:none}
     .product-stage{min-height:575px}.console{max-width:600px}.practice-card{right:8px}
     .section-head{grid-template-columns:1fr;gap:20px}.section-head > p{max-width:590px}
     .problem-grid,.method-grid{grid-template-columns:1fr;gap:55px}
@@ -547,9 +559,10 @@
   @media (max-width:600px){
     body{font-size:16px}
     .wrap{width:calc(100% - 30px)}
-    .nav-shell{min-height:68px;gap:9px}.brand-mark{width:28px;height:28px}.brand-name{font-size:15px}.nav-shell > .nav-cta{min-height:40px;padding:0 12px;font-size:11px;white-space:nowrap}.menu-button{width:40px;height:40px}
-    .hero{padding:106px 0 62px;background-size:auto 720px}.hero-copy{text-align:left}.hero .eyebrow{justify-content:flex-start;font-size:11px}.hero h1{font-size:clamp(44px,12.8vw,52px);margin:20px 0}.hero-lead{font-size:17px}.hero-actions{justify-content:flex-start;display:grid}.button{width:100%;min-height:51px}.hero-note{text-align:center}.hero-proof{justify-content:flex-start;gap:11px 18px;margin-top:32px}.hero-proof span{font-size:11px}
+    .nav-shell{min-height:68px;gap:9px}.brand-mark{width:28px;height:28px}.brand-name{font-size:15px}.nav-shell > .nav-cta{display:none}.menu-button{width:40px;height:40px;margin-left:auto}
+    .hero{padding:88px 0 62px}.hero-grid{gap:36px}.hero-copy{text-align:left}.hero .eyebrow{justify-content:flex-start;font-size:11px}.hero h1{font-size:clamp(43px,12.4vw,50px);margin:20px 0}.hero-lead{font-size:17px}.hero-actions{justify-content:flex-start;display:grid}.button{width:100%;min-height:51px}.hero-note{text-align:center}.hero-proof{justify-content:flex-start;gap:11px 18px;margin-top:32px}.hero-proof span{font-size:11px}
     .hero-proof{display:none}.product-stage{min-height:490px;margin:0 -6px}.console{padding:10px;border-radius:24px;transform:none}.console-body{grid-template-columns:1fr;min-height:384px}.console-side{display:none}.console-main{padding:20px 17px}.console-title .ui-heading{font-size:19px}.incoming{padding:13px}.automation-line{grid-template-columns:1fr 22px 1fr}.auto-card{padding:10px}.practice-card{width:158px;right:-3px;bottom:-28px;padding:7px}.practice-card img{height:75px}.practice-card p{font-size:9px}
+    .team-hero-stage{order:-1;margin:0 -2px}.team-hero-frame{border-width:6px;border-radius:25px}.team-hero-mark{padding:7px 9px;font-size:8px}.team-hero-caption{grid-template-columns:1fr;padding:15px 16px 14px;gap:6px}.team-hero-caption strong{grid-column:1;font-size:14px}.team-hero-caption small{grid-column:1;grid-row:auto;max-width:none;text-align:left;font-size:10px}
     .practice-proof{padding:28px 0}.practice-proof-copy{grid-template-columns:36px 1fr;gap:13px}.practice-proof-no{width:36px;height:36px}.practice-proof h2{font-size:27px}.practice-proof-actions{display:grid}.practice-proof-actions .button{width:100%}.practice-proof-facts{gap:6px}.practice-proof-facts span{font-size:10px}
     .problem,.flow,.capabilities,.method{padding:92px 0}.problem-grid{gap:45px}.problem h2,.section-head h2,.method h2{font-size:42px}.problem-copy{font-size:17px}.friction{grid-template-columns:42px 1fr;padding:14px}.friction i{width:39px;height:39px}
     .cases{padding:92px 0;border-radius:30px 30px 0 0}.section-head{margin-bottom:38px}.section-head > p{font-size:16px}.case-feature{padding:10px;border-radius:24px}.browser-frame{min-height:290px}.cockpit-photo{min-height:0;aspect-ratio:16/10;border-radius:17px}.cockpit-photo img{min-height:0}.cockpit-visual-note{left:10px;bottom:10px;font-size:7px}.cockpit-map{min-height:auto;padding:14px}.cockpit-tools{grid-template-columns:repeat(2,1fr)}.cockpit-network{grid-template-columns:1fr;padding-top:13px}.cockpit-network::before{display:none}.cockpit-node{min-height:0}.cockpit-node::before{display:none}.cockpit-caption{padding-top:10px}.case-copy{padding:22px 12px 16px}.case-copy h3{font-size:36px}.case-small{grid-template-columns:1fr}.case-small picture{min-height:210px;max-height:230px}.case-small-content{padding:24px}.case-small-content h3{font-size:25px}.case-reference picture{min-height:230px;max-height:250px}.case-reference .case-small-content{padding:27px 24px}.case-reference .case-small-content h3{font-size:27px}.reference-duo{min-height:290px}.reference-inset{right:10px;bottom:10px;width:65%;height:46%;border-width:3px;border-radius:10px}
@@ -615,41 +628,30 @@
   <section class="hero" id="start">
     <div class="wrap hero-grid">
       <div class="hero-copy reveal is-visible">
-        <p class="eyebrow">Für Mittelstand, Handwerk &amp; Dienstleister</p>
-        <h1>Wir entwickeln Websites und Apps. <em>Wir begleiten Ihren KI-Einstieg.</em></h1>
-        <p class="hero-lead">TOMORROWWORKS plant, gestaltet und programmiert Firmenwebsites, individuelle Unternehmens-Apps und einen nachvollziehbaren Einstieg in KI — passend zu Ihrem Betrieb.</p>
+        <p class="eyebrow">Ihre Website. Unser gemeinsamer Auftrag.</p>
+        <h1>Wir kümmern uns um Ihre Website. <em>Damit neue Kunden leichter zu Ihnen finden.</em></h1>
+        <p class="hero-lead">TOMORROWWORKS modernisiert Ihren Auftritt, macht Ihre Leistungen klar sichtbar und führt Interessenten auf direktem Weg zur Anfrage. Auf Wunsch entwickeln wir dazu passende Apps und KI-Lösungen.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#kontakt">Kostenloses Erstgespräch · 20 Min. <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="button primary" href="#kontakt">Website modernisieren · 20 Min. <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="button secondary" href="#live-projekte">Live-Websites ansehen</a>
         </div>
         <p class="hero-note">Persönlich in Mosbach oder online · passend zu Ihrem Betrieb</p>
         <div class="hero-proof" role="group" aria-label="Leistungsversprechen">
-          <span><i></i>Aus eigener Betriebspraxis</span>
-          <span><i></i>Konzept, Design &amp; Entwicklung</span>
-          <span><i></i>Direkter Ansprechpartner</span>
+          <span><i></i>Echtes Team statt anonymer Agentur</span>
+          <span><i></i>Modern, mobil &amp; klar</span>
+          <span><i></i>Direkter Weg zur Anfrage</span>
         </div>
       </div>
 
-      <div class="studio-stage reveal is-visible" role="group" aria-label="Beispiele für Website, App und KI-Lösung">
-        <div class="studio-glow"></div>
-        <div class="studio-window">
-          <div class="studio-bar"><span class="studio-brand"><b>TW</b> Digital Studio</span><span class="studio-tabs"><span class="active">Website</span><span>App</span><span>KI</span></span></div>
-          <div class="studio-canvas">
-            <div class="web-preview">
-              <div class="preview-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-              <picture><source srcset="bilder/screenshots/landing_mietwagen.webp" type="image/webp"><img src="bilder/screenshots/landing_mietwagen.jpg" alt="Beispiel einer entwickelten Unternehmenswebsite" width="1280" height="800" decoding="async" fetchpriority="high"></picture>
-              <p class="preview-label">Unternehmenswebsite <span>Konzept · Design · Entwicklung</span></p>
-            </div>
-            <div class="app-preview">
-              <picture><source srcset="bilder/screenshots/app_zeiterfassung.webp" type="image/webp"><img src="bilder/screenshots/app_zeiterfassung.jpg" alt="Beispiel einer individuellen Unternehmens-App" width="1280" height="800" decoding="async"></picture>
-              <p>Individuelle App<span>für den täglichen Einsatz</span></p>
-            </div>
-            <div class="ai-preview">
-              <div class="ai-preview-head"><span>KI-Einstieg</span><i></i></div>
-              <p><strong>Geeigneten Anwendungsfall finden.</strong><br>Überschaubar starten, prüfen und gemeinsam weiterentwickeln.</p>
-            </div>
-          </div>
-        </div>
+      <div class="team-hero-stage reveal is-visible">
+        <figure class="team-hero-frame">
+          <img src="bilder/tomorrowworks-team-hero-v1.png" alt="Christopher Gärtner, Flavio Rizzato, Margita Höfer und Marcel Gärtner als TOMORROWWORKS-Team" width="1280" height="853" decoding="async" fetchpriority="high">
+          <figcaption class="team-hero-caption">
+            <span class="team-hero-mark">Ihr Team · persönlich für Sie da</span>
+            <strong>Flavio · Christopher · Margita · Marcel</strong>
+            <small>Teamvisualisierung aus den echten Porträts</small>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
