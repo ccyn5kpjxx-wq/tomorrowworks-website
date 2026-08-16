@@ -14,7 +14,7 @@
       image: 'bilder/screenshots/homepages/rizzato-kuechen-homepage.png',
       mode: 'embed',
       label: 'Interaktive Live-Vorschau',
-      note: 'Die öffentliche Website wird erst jetzt geladen. Formulare sind innerhalb der Vorschau deaktiviert.'
+      note: 'Die externe Website wird erst nach Ihrer Bestätigung geladen. Dabei werden technische Verbindungsdaten an rizzatokuechen.de übertragen.'
     },
     autovermietung: {
       title: 'Autovermietung MOS',
@@ -22,7 +22,7 @@
       image: 'bilder/screenshots/homepages/autovermietung-mos-homepage.png',
       mode: 'embed',
       label: 'Interaktive Live-Vorschau',
-      note: 'Die öffentliche Website wird erst jetzt geladen. Formulare sind innerhalb der Vorschau deaktiviert.'
+      note: 'Die externe Website wird erst nach Ihrer Bestätigung geladen. Dabei werden technische Verbindungsdaten an autovermietung-mos.de übertragen.'
     }
   };
 
@@ -136,14 +136,43 @@
       deviceWrap.hidden = project.mode !== 'embed';
 
       if (project.mode === 'embed') {
-        const iframe = document.createElement('iframe');
-        iframe.title = `${project.title} – interaktive Website-Vorschau`;
-        iframe.loading = 'eager';
-        iframe.referrerPolicy = 'no-referrer';
-        iframe.setAttribute('sandbox', 'allow-scripts allow-same-origin');
-        iframe.src = project.url;
-        iframe.addEventListener('load', () => { status.textContent = 'Live geladen · Formulare bleiben in der Vorschau deaktiviert.'; }, {once:true});
-        viewport.append(iframe);
+        const consent = document.createElement('div');
+        consent.className = 'tw-preview-consent';
+        const preview = document.createElement('img');
+        preview.src = project.image;
+        preview.alt = '';
+        const card = document.createElement('div');
+        card.className = 'tw-preview-consent-card';
+        const cardTitle = document.createElement('b');
+        cardTitle.textContent = 'Externe Live-Vorschau laden?';
+        const cardText = document.createElement('p');
+        cardText.textContent = 'Beim Laden werden Ihre IP-Adresse, Browserdaten und gegebenenfalls Cookies an den Betreiber der externen Website übertragen.';
+        const actions = document.createElement('div');
+        actions.className = 'tw-preview-consent-actions';
+        const loadButton = document.createElement('button');
+        loadButton.type = 'button';
+        loadButton.className = 'tw-preview-load';
+        loadButton.textContent = 'Externe Vorschau laden';
+        const privacy = document.createElement('a');
+        privacy.href = 'datenschutz.html#live-vorschauen';
+        privacy.textContent = 'Datenschutzhinweise';
+        actions.append(loadButton, privacy);
+        card.append(cardTitle, cardText, actions);
+        consent.append(preview, card);
+        viewport.append(consent);
+        loadButton.addEventListener('click', () => {
+          const device = viewport.classList.contains('is-mobile') ? 'mobile' : 'desktop';
+          clearViewport();
+          setDevice(device);
+          const iframe = document.createElement('iframe');
+          iframe.title = `${project.title} – interaktive Website-Vorschau`;
+          iframe.loading = 'eager';
+          iframe.referrerPolicy = 'no-referrer';
+          iframe.setAttribute('sandbox', 'allow-scripts allow-same-origin');
+          iframe.src = project.url;
+          iframe.addEventListener('load', () => { status.textContent = 'Externe Website geladen · native Formularübermittlungen sind in der Einbettung eingeschränkt.'; }, {once:true});
+          viewport.append(iframe);
+        }, {once:true});
       } else {
         const staticView = document.createElement('div');
         staticView.className = 'tw-preview-static';
